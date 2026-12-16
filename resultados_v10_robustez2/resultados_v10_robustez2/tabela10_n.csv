@@ -1,0 +1,10 @@
+Alvo,Cenario,n
+FCL/AT,sem_tratamento,3110
+FCL/AT,winsor_1_99,3110
+FCL/AT,winsor_5_95_iqr,2961
+ΔEBITDA/AT,sem_tratamento,3053
+ΔEBITDA/AT,winsor_1_99,3053
+ΔEBITDA/AT,winsor_5_95_iqr,2703
+ΔLL/AT,sem_tratamento,3241
+ΔLL/AT,winsor_1_99,3241
+ΔLL/AT,winsor_5_95_iqr,2734
