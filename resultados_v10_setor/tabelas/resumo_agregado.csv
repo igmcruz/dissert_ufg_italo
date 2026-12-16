@@ -1,0 +1,10 @@
+Alvo,Modelo,n_setores,setores_supera_Naive,setores_testados,supera_e_significativo_5pct,pior_e_significativo_5pct
+ΔLL/AT,Random Forest,14,12,14,4,0
+ΔLL/AT,XGBoost,14,10,14,1,1
+ΔLL/AT,LightGBM,14,6,14,0,1
+ΔEBITDA/AT,Random Forest,13,12,13,6,0
+ΔEBITDA/AT,XGBoost,13,12,13,4,0
+ΔEBITDA/AT,LightGBM,13,11,13,3,0
+FCL/AT,Random Forest,14,12,13,8,0
+FCL/AT,XGBoost,14,12,13,5,0
+FCL/AT,LightGBM,14,12,13,4,0
