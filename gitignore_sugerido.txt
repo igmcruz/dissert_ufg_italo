@@ -1,0 +1,13 @@
+# ambiente e cache
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+# dados licenciados (Economatica) - não redistribuir
+*.xlsx
+data/
+# rascunhos e arquivos pessoais
+scratch/
+resultados_v10_robustez2/_tmp_pipeline/
+*.pdf
+.claude/
